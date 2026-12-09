@@ -1,20 +1,20 @@
 {
-  "name": "numpy_quaternion",
-  "package": "numpy-quaternion",
-  "version": "1.0.0",
-  "title": "مكتبة numpy_quaternion — مكتبة quaternion للغة APL للغة APL",
-  "description": "مكتبة quaternion للغة APL. كلمات عربية للغة APL تلف حزمة quaternion.",
-  "entry": "numpy_quaternion_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "numpy-quaternion"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "numpy_quaternion"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-numpy_quaternion"
+ "name": "numpy_quaternion",
+ "package": "numpy-quaternion",
+ "version": "1.0.0",
+ "title": "مكتبة numpy_quaternion للغة APL",
+ "description": "مكتبة quaternion للغة APL. كلمات عربية للغة APL تلف حزمة quaternion.",
+ "entry": "numpy_quaternion_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "numpy-quaternion"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "numpy_quaternion"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-numpy_quaternion"
 }
